@@ -13,8 +13,8 @@ Final-year B.Tech Computer Science and Engineering student specializing in cyber
 | Project | Focus & contributions | Stack |
 | :-- | :-- | :-- |
 | [**ChainC2 Sentinel**](https://github.com/KarthikeyaSukka756/KLH-CSE-Y23-2320030097-ChainC2-Sentinel) | Independently conceived and developed a defensive framework that correlates endpoint, blockchain RPC and network telemetry to detect blockchain-mediated command-and-control. Includes explainable scoring, a monitoring dashboard and forensic evidence preservation. | Python · Flask · EVM · Web3.py |
-| [**MalwareScope**](https://github.com/KarthikeyaSukka756/MalwareScope) | Offline static PE analysis platform for extracting binary metadata, calculating entropy, scoring suspicious characteristics and generating forensic PDF reports without executing samples. | Python · Flask · SQLite |
 | [**OjasRaksha**](https://github.com/KarthikeyaSukka756/Hedera-APEX-Hackathon) | Collaborative research prototype for patient-controlled healthcare data consent. Contributed to consent design, Solidity access control and research writing. Co-authored paper accepted and presented at IC-SQITS 2026; proceedings publication pending. | Hedera · Solidity · React · IPFS |
+| [**MalwareScope**](https://github.com/KarthikeyaSukka756/MalwareScope) | Offline static PE analysis platform for extracting binary metadata, calculating entropy, scoring suspicious characteristics and generating forensic PDF reports without executing samples. | Python · Flask · SQLite |
 
 ### Research interests
 
